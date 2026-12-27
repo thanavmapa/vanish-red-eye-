@@ -30,6 +30,4 @@ Press **Space** to start the effect without the hand sign, and **F** for full sc
 
 The camera picture is processed in your browser and is never uploaded. The page downloads the MediaPipe code and models from jsDelivr and Google, so it needs internet.
 
-## Credits
-
-Idea from an Instagram reel. Built with [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) and with help from AI.
+`
