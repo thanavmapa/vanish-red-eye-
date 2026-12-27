@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crow Exit</title>
+  <meta name="description" content="Make a hand sign at your webcam and vanish into a flock of crows.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Crow Exit</h1>
+      <p>Press your hands together in front of your mouth and vanish into crows.</p>
+    </header>
+
+    <div id="stage">
+      <canvas id="view" width="1280" height="720"></canvas>
+      <button id="start">Turn on camera</button>
+    </div>
+
+    <p id="message" role="status">Your video stays in this browser. Nothing is uploaded.</p>
+
+    <div id="controls">
+      <button id="trigger" disabled>Vanish now <kbd>Space</kbd></button>
+      <button id="fullscreen">Full screen <kbd>F</kbd></button>
+      <label>
+        Come back
+        <select id="returnMode">
+          <option value="auto">by itself after 2 seconds</option>
+          <option value="sign">when I make the sign again</option>
+        </select>
+      </label>
+    </div>
+  </main>
+  <script src="crows.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
